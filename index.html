@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nama Brand - Camilan & Dessert Rumahan Surabaya</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        :root {
+            --cream: #F5E9DA;
+            --terracotta: #C76B4F;
+            --terracotta-dark: #A8523D;
+            --cream-dark: #E8DCC9;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--cream);
+            color: #333;
+        }
+        
+        .terracotta-bg {
+            background-color: var(--terracotta);
+        }
+        
+        .terracotta-text {
+            color: var(--terracotta);
+        }
+        
+        .terracotta-hover:hover {
+            background-color: var(--terracotta-dark);
+        }
+        
+        .card-shadow {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        
+        .border-terracotta {
+            border-color: var(--terracotta);
+        }
+    </style>
+</head>
+<body>
+    <!-- Capacity Control Badge -->
+    <div class="fixed top-4 right-4 z-50">
+        <div class="bg-terracotta text-white px-4 py-2 rounded-full shadow-lg text-sm font-semibold">
+            Kuota Hari Ini: 15 Porsi
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex flex-col items-center justify-center relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-b from-cream via-white to-cream opacity-50"></div>
+        
+        <div class="container mx-auto px-4 py-20 text-center relative z-10">
+            <div class="inline-block mb-6">
+                <span class="bg-terracotta text-white px-3 py-1 rounded-full text-xs font-semibold">Sistem Pre-Order (PO) & Kuota Harian Terbatas</span>
+            </div>
+            
+            <h1 class="text-5xl md:text-6xl font-bold mb-6 text-terracotta">
+                NAMA BRAND
+            </h1>
+            
+            <p class="text-lg md:text-xl text-gray-600 mb-8 max-w-2xl mx-auto leading-relaxed">
+                Kami hadir dengan camilan & dessert rumahan yang dibuat dengan penuh cinta di dapur tetangga Surabaya. 
+                Setiap batch dipakai bahan pilihan, dimasak tradisional, dan langsung dihidangkan untuk Anda. 
+                Rasa autentik, kualitas terjamin, dengan kuota terbatas setiap hari!
+            </p>
+            
+            <a href="https://wa.me/6281234567890?text=Hai%20Pak/Bu%2C%20saya%20ingin%20pre-order%20camilan%20di%20Nama%20Brand.%20Mohon%20info%20kurang-lebihnya." target="_blank" 
+               class="bg-terracotta hover:bg-[#A8523D] text-white font-semibold px-8 py-4 rounded-full text-lg shadow-lg transition-all duration-300 transform hover:scale-105 inline-block">
+                Pesan Sekarang via WhatsApp
+            </a>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2">
+            <div class="w-6 h-10 border-2 border-terracotta rounded-full flex items-center justify-center">
+                <div class="w-2 h-2 bg-terracotta rounded-full animate-bounce"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Showcase -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-terracotta">Menu Kami</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Menu Item 1 -->
+                <div class="bg-white rounded-xl card-shadow border border-terracotta overflow-hidden">
+                    <img src="https://via.placeholder.com/300x200/FFE0B2/FF8A65?text=Kue+Lapis" alt="Kue Lapis" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-terracotta">Kue Lapis Surabaya</h3>
+                        <p class="text-gray-600 mb-4 text-sm">Lapis legit legit dengan rasa manis dan gula aren alami.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-2xl font-bold text-terracotta">Rp 15.000</span>
+                        </div>
+                        <a href="https://wa.me/6281234567890?text=Hai%20Pak/Bu%2C%20saya%20ingin%20pesan%20Kue%20Lapis%20Surabaya%20sebanyak%201%20porsi.%20Minimal%20PO%20hati:%20Rp%2015.000" 
+                           target="_blank" 
+                           class="w-full bg-terracotta hover:bg-[#A8523D] text-white text-center py-2 rounded-full font-medium text-sm transition-all duration-300">
+                            Pesan via WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2 -->
+                <div class="bg-white rounded-xl card-shadow border border-terracotta overflow-hidden">
+                    <img src="https://via.placeholder.com/300x200/FBCFA5/FF8A65?text=Putu+Ayu" alt="Putu Ayu" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-terracotta">Putu Ayu Kuning</h3>
+                        <p class="text-gray-600 mb-4 text-sm">Kue putu tradisional dengan sirup gula merah manis.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-2xl font-bold text-terracotta">Rp 12.000</span>
+                        </div>
+                        <a href="https://wa.me/6281234567890?text=Hai%20Pak/Bu%2C%20saya%20ingin%20pesan%20Putu%20Ayu%20Kuning%20sebanyak%201%20porsi.%20Minimal%20PO%20hati:%20Rp%2012.000" 
+                           target="_blank" 
+                           class="w-full bg-terracotta hover:bg-[#A8523D] text-white text-center py-2 rounded-full font-medium text-sm transition-all duration-300">
+                            Pesan via WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 -->
+                <div class="bg-white rounded-xl card-shadow border border-terracotta overflow-hidden">
+                    <img src="https://via.placeholder.com/300x200/E8C6A6/FF8A65?text=Donat+Co" alt="Donat Co" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-terracotta">Donat Co (Coklat)</h3>
+                        <p class="text-gray-600 mb-4 text-sm">Donat gelembung padat dengan topping coklat premium.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-2xl font-bold text-terracotta">Rp 8.000</span>
+                        </div>
+                        <a href="https://wa.me/6281234567890?text=Hai%20Pak/Bu%2C%20saya%20ingin%20pesan%20Donat%20Co%20Coklat%20sebanyak%201%20porsi.%20Minimal%20PO%20hati:%20Rp%208.000" 
+                           target="_blank" 
+                           class="w-full bg-terracotta hover:bg-[#A8523D] text-white text-center py-2 rounded-full font-medium text-sm transition-all duration-300">
+                            Pesan via WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Menu Item 4 -->
+                <div class="bg-white rounded-xl card-shadow border border-terracotta overflow-hidden">
+                    <img src="https://via.placeholder.com/300x200/D4B38C/FF8A65?text=Klepon" alt="Klepon" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-terracotta">Klepon Kelapa</h3>
+                        <p class="text-gray-600 mb-4 text-sm">Klepon gula merah kemasan kemasan, hangatur beraroma.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-2xl font-bold text-terracotta">Rp 10.000</span>
+                        </div>
+                        <a href="https://wa.me/6281234567890?text=Hai%20Pak/Bu%2C%20saya%20ingin%20pesan%20Klepon%20Kelapa%20sebanyak%201%20porsi.%20Minimal%20PO%20hati:%20Rp%2010.000" 
+                           target="_blank" 
+                           class="w-full bg-terracotta hover:bg-[#A8523D] text-white text-center py-2 rounded-full font-medium text-sm transition-all duration-300">
+                            Pesan via WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cara Pemesanan -->
+    <section class="py-20 bg-[#F5E9DA]">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-terracotta">Cara Pemesanan</h2>
+            
+            <div class="max-w-3xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Step 1 -->
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-terracotta text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">1</div>
+                        <h3 class="text-xl font-semibold mb-3">Pilih Menu</h3>
+                        <p class="text-gray-600">Pilih camilan atau dessert yang ingin Anda pesan dari menu kami.</p>
+                    </div>
+                    
+                    <!-- Step 2 -->
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-terracotta text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">2</div>
+                        <h3 class="text-xl font-semibold mb-3">Konfirmasi Slot PO</h3>
+                        <p class="text-gray-600">Klik tombol WhatsApp untuk memasyarakakan pesanan dengan kuota terbatas hari ini.</p>
+                    </div>
+                    
+                    <!-- Step 3 -->
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-terracotta text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">3</div>
+                        <h3 class="text-xl font-semibold mb-3">Kirim/Ambil di Surabaya</h3>
+                        <p class="text-gray-600">Konfirmasi pembayaran dan pilih lokasi pengambilan di area Surabaya & sekitarnya.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-terracotta text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <h3 class="text-2xl font-bold mb-4">Nama Brand</h3>
+                <p class="mb-6">Camilan & Dessert Rumahan Kami<br>
+                   Meluluui Kualitas Terjamin di Surabaya & Sekitarnya</p>
+                
+                <div class="bg-white bg-opacity-10 rounded-full px-6 py-3 inline-block mb-6">
+                    <p class="font-semibold">Hubungi Kami: <a href="https://wa.me/6281234567890" target="_blank" class="underline hover:text-terracotta-light">6281234567890</a></p>
+                </div>
+                
+                <div class="border-t border-terracotta/DARK pt-6 text-sm">
+                    <p>&amp;copy; 2024 Nama Brand. Semua hak dilindungi.</p>
+                    <p class="mt-2">Lokasi: Surabaya, Indonesia | Pengiriman: Gratis untuk area Surabaya Utara, Selatan, Timur, Barat Daya</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
