@@ -16,7 +16,7 @@ Landing page responsif untuk microbusiness Depot Bu Rudy Surabaya - Sambal Ijo &
 
 ## Deploy
 
-GitHub Pages aktif di: https://hermesyuda.github.io/katalog-kuliner/
+GitHub Pages aktif di: https://yudalab24.github.io/katalog-kuliner/
 
 ## Penggunaan
 
@@ -27,3 +27,9 @@ Landing page ini dirancang khusus untuk Depot Bu Rudy Surabaya dengan:
 - WhatsApp: 6281234567890
 - Jam tutup PO: 19.00 WIB
 - Kuota harian: Maks 20 porsi
+
+## Repository
+
+- Name: katalog-kuliner
+- Owner: YudaLab24
+- Commit (main/gh-pages): 5fcedca4c36ae42c2abaf9bfd2a0363307b35e55
