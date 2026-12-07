@@ -3,16 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nama Brand - Camilan & Dessert Rumahan Surabaya</title>
+    <title>Depot Bu Rudy Surabaya - Sambal Ijo & Masakan Rumahan Autentik</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
         
         :root {
             --cream: #F5E9DA;
+            --amber: #FFA500;
             --terracotta: #C76B4F;
             --terracotta-dark: #A8523D;
-            --cream-dark: #E8DCC9;
+            --terracotta-light: #E8DCC9;
         }
         
         body {
@@ -29,6 +30,10 @@
             color: var(--terracotta);
         }
         
+        .amber-text {
+            color: var(--amber);
+        }
+        
         .terracotta-hover:hover {
             background-color: var(--terracotta-dark);
         }
@@ -43,36 +48,54 @@
     </style>
 </head>
 <body>
-    <!-- Capacity Control Badge -->
+    <!-- Kuota Hari Ini Terbatas Badge -->
     <div class="fixed top-4 right-4 z-50">
-        <div class="bg-terracotta text-white px-4 py-2 rounded-full shadow-lg text-sm font-semibold">
-            Kuota Hari Ini: 15 Porsi
+        <div class="bg-terracotta text-white px-4 py-2 rounded-full shadow-lg text-sm font-semibold animate-pulse">
+            Kuota Hari Ini: Maks 20 Porsi
         </div>
     </div>
 
+    <!-- PO Schedule Banner -->
+    <div class="bg-amber text-white py-3 px-4 text-center sticky top-0 z-40">
+        <p class="font-semibold text-sm">Pre-Order (PO) & Kuota Harian Terbatas | Tutup jam 19.00 WIB</p>
+    </div>
+
     <!-- Hero Section -->
-    <section class="min-h-screen flex flex-col items-center justify-center relative overflow-hidden">
+    <section class="min-h-screen flex flex-col items-center justify-center relative overflow-hidden pt-16">
         <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-b from-cream via-white to-cream opacity-50"></div>
         
         <div class="container mx-auto px-4 py-20 text-center relative z-10">
             <div class="inline-block mb-6">
-                <span class="bg-terracotta text-white px-3 py-1 rounded-full text-xs font-semibold">Sistem Pre-Order (PO) & Kuota Harian Terbatas</span>
+                <span class="bg-terracotta text-white px-3 py-1 rounded-full text-xs font-semibold">Sambal Ijo Spesial & Masakan Rumahan Autentik Surabaya</span>
             </div>
             
             <h1 class="text-5xl md:text-6xl font-bold mb-6 text-terracotta">
-                NAMA BRAND
+                Depot Bu Rudy Surabaya
             </h1>
             
             <p class="text-lg md:text-xl text-gray-600 mb-8 max-w-2xl mx-auto leading-relaxed">
-                Kami hadir dengan camilan & dessert rumahan yang dibuat dengan penuh cinta di dapur tetangga Surabaya. 
-                Setiap batch dipakai bahan pilihan, dimasak tradisional, dan langsung dihidangkan untuk Anda. 
-                Rasa autentik, kualitas terjamin, dengan kuota terbatas setiap hari!
+                Menyajikan sambal ijo & masakan rumahan autentik dengan rasa tradisional Surabaya. 
+                Semua menu dibuat dengan bahan pilihan, dimasak penuh cinta, dan langsung dihidangkan. 
+                Kuota terbatas 20 porsi/hari - pesan sebelum tutup jam 19.00 WIB!
             </p>
             
-            <a href="https://wa.me/6281234567890?text=Hai%20Pak/Bu%2C%20saya%20ingin%20pre-order%20camilan%20di%20Nama%20Brand.%20Mohon%20info%20kurang-lebihnya." target="_blank" 
-               class="bg-terracotta hover:bg-[#A8523D] text-white font-semibold px-8 py-4 rounded-full text-lg shadow-lg transition-all duration-300 transform hover:scale-105 inline-block">
-                Pesan Sekarang via WhatsApp
-            </a>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">
+                <a href="https://wa.me/6281234567890?text=Hai%20Pak%2C%20saya%20ingin%20pre-order%20sambal%20ijo%20dan%20masakan%20rumahan%20di%20Depot%20Bu%20Rudy.%20Mohon%20info%20kurang-lebihnya.%20Saya%20bergantung%20kuota%20terbatas%20maks%2020%20porsi%20per%20hari." target="_blank" 
+                   class="bg-terracotta hover:bg-[#A8523D] text-white font-semibold px-8 py-4 rounded-full text-lg shadow-lg transition-all duration-300 transform hover:scale-105 inline-block flex items-center justify-center">
+                    <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5v12c0 .55.45 1 1 1h16c.55 0 1-.45 1-1V8z"/>
+                    </svg>
+                    Pesan via WhatsApp
+                </a>
+                
+                <button onclick="window.location.href='#menu'" class="bg-amber hover:bg-[#e08900] text-white font-semibold px-8 py-4 rounded-full text-lg shadow-lg transition-all duration-300">
+                    Lihat Menu
+                </button>
+            </div>
+            
+            <div class="text-xs text-gray-500">
+                <p>Delivery: Wonokromo & Surabaya Selatan | Kurir Instan / Ambil di Tempat</p>
+            </div>
         </div>
         
         <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2">
@@ -83,72 +106,72 @@
     </section>
 
     <!-- Menu Showcase -->
-    <section class="py-20 bg-white">
+    <section id="menu" class="py-20 bg-white">
         <div class="container mx-auto px-4">
             <h2 class="text-4xl font-bold text-center mb-12 text-terracotta">Menu Kami</h2>
             
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                <!-- Menu Item 1 -->
+                <!-- Menu Item 1: Sambal Ijo -->
                 <div class="bg-white rounded-xl card-shadow border border-terracotta overflow-hidden">
-                    <img src="https://via.placeholder.com/300x200/FFE0B2/FF8A65?text=Kue+Lapis" alt="Kue Lapis" class="w-full h-48 object-cover">
+                    <img src="https://via.placeholder.com/300x200/FFE0B2/FF8A65?text=Sambal+Ijo" alt="Sambal Ijo" class="w-full h-48 object-cover">
                     <div class="p-6">
-                        <h3 class="text-xl font-semibold mb-2 text-terracotta">Kue Lapis Surabaya</h3>
-                        <p class="text-gray-600 mb-4 text-sm">Lapis legit legit dengan rasa manis dan gula aren alami.</p>
+                        <h3 class="text-xl font-semibold mb-2 text-terracotta">Sambal Ijo Spesial</h3>
+                        <p class="text-gray-600 mb-4 text-sm">Sambal hijau pedas dengan campuran cabai mentah & rempah autentik Surabaya.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-2xl font-bold text-terracotta">Rp 35.000</span>
+                        </div>
+                        <a href="https://wa.me/6281234567890?text=Hai%20Pak%2C%20saya%20ingin%20pre-order%20Sambal%20Ijo%20Spesial%20di%20Depot%20Bu%20Rudy.%20Berapa%20banyak%20porsi%20yang%2 ingin%20anda%20pesan%3F" 
+                           target="_blank" 
+                           class="w-full bg-terracotta hover:bg-[#A8523D] text-white text-center py-2 rounded-full font-medium text-sm transition-all duration-300">
+                            Pesan via WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2: Ayam Bakar -->
+                <div class="bg-white rounded-xl card-shadow border border-terracotta overflow-hidden">
+                    <img src="https://via.placeholder.com/300x200/FBCFA5/FF8A65?text=Ayam+Bakar" alt="Ayam Bakar" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-terracotta">Ayam Bakar Kecap</h3>
+                        <p class="text-gray-600 mb-4 text-sm">Ayam goreng daging lembap, dibakar dengan kecap manis & sedikit pedas.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-2xl font-bold text-terracotta">Rp 45.000</span>
+                        </div>
+                        <a href="https://wa.me/6281234567890?text=Hai%20Pak%2C%20saya%20ingin%20pre-order%20Ayam%20Bakar%20Kecap%20di%20Depot%20Bu%20Rudy.%20Berapa%20banyak%20porsi%20yang%20ingin%20anda%20pesan%3F" 
+                           target="_blank" 
+                           class="w-full bg-terracotta hover:bg-[#A8523D] text-white text-center py-2 rounded-full font-medium text-sm transition-all duration-300">
+                            Pesan via WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3: Nasi Campur -->
+                <div class="bg-white rounded-xl card-shadow border border-terracotta overflow-hidden">
+                    <img src="https://via.placeholder.com/300x200/E8C6A6/FF8A65?text=Nasi+Campur" alt="Nasi Campur" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-terracotta">Nasi Campur Bu Rudy</h3>
+                        <p class="text-gray-600 mb-4 text-sm">Nasi lengkap dengan ayam bakar, sambal ijo, telur rebus & lalapan segar.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-2xl font-bold text-terracotta">Rp 55.000</span>
+                        </div>
+                        <a href="https://wa.me/6281234567890?text=Hai%20Pak%2C%20saya%20ingin%20pre-order%20Nasi%20Campur%20Bu%20Rudy%20di%20Depot%20Bu%20Rudy.%20Berapa%20banyak%20porsi%20yang%20ingin%20anda%20pesan%3F" 
+                           target="_blank" 
+                           class="w-full bg-terracotta hover:bg-[#A8523D] text-white text-center py-2 rounded-full font-medium text-sm transition-all duration-300">
+                            Pesan via WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Menu Item 4: Es Daun Jeruk -->
+                <div class="bg-white rounded-xl card-shadow border border-terracotta overflow-hidden">
+                    <img src="https://via.placeholder.com/300x200/D4B38C/FF8A65?text=Es+Daun+Jeruk" alt="Es Daun Jeruk" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-terracotta">Es Daun Jeruk Kunci</h3>
+                        <p class="text-gray-600 mb-4 text-sm">Minuman segar daun jeruk kunci dengan gula merah, nikam sekali!</p>
                         <div class="flex justify-between items-center mb-4">
                             <span class="text-2xl font-bold text-terracotta">Rp 15.000</span>
                         </div>
-                        <a href="https://wa.me/6281234567890?text=Hai%20Pak/Bu%2C%20saya%20ingin%20pesan%20Kue%20Lapis%20Surabaya%20sebanyak%201%20porsi.%20Minimal%20PO%20hati:%20Rp%2015.000" 
-                           target="_blank" 
-                           class="w-full bg-terracotta hover:bg-[#A8523D] text-white text-center py-2 rounded-full font-medium text-sm transition-all duration-300">
-                            Pesan via WhatsApp
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Menu Item 2 -->
-                <div class="bg-white rounded-xl card-shadow border border-terracotta overflow-hidden">
-                    <img src="https://via.placeholder.com/300x200/FBCFA5/FF8A65?text=Putu+Ayu" alt="Putu Ayu" class="w-full h-48 object-cover">
-                    <div class="p-6">
-                        <h3 class="text-xl font-semibold mb-2 text-terracotta">Putu Ayu Kuning</h3>
-                        <p class="text-gray-600 mb-4 text-sm">Kue putu tradisional dengan sirup gula merah manis.</p>
-                        <div class="flex justify-between items-center mb-4">
-                            <span class="text-2xl font-bold text-terracotta">Rp 12.000</span>
-                        </div>
-                        <a href="https://wa.me/6281234567890?text=Hai%20Pak/Bu%2C%20saya%20ingin%20pesan%20Putu%20Ayu%20Kuning%20sebanyak%201%20porsi.%20Minimal%20PO%20hati:%20Rp%2012.000" 
-                           target="_blank" 
-                           class="w-full bg-terracotta hover:bg-[#A8523D] text-white text-center py-2 rounded-full font-medium text-sm transition-all duration-300">
-                            Pesan via WhatsApp
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Menu Item 3 -->
-                <div class="bg-white rounded-xl card-shadow border border-terracotta overflow-hidden">
-                    <img src="https://via.placeholder.com/300x200/E8C6A6/FF8A65?text=Donat+Co" alt="Donat Co" class="w-full h-48 object-cover">
-                    <div class="p-6">
-                        <h3 class="text-xl font-semibold mb-2 text-terracotta">Donat Co (Coklat)</h3>
-                        <p class="text-gray-600 mb-4 text-sm">Donat gelembung padat dengan topping coklat premium.</p>
-                        <div class="flex justify-between items-center mb-4">
-                            <span class="text-2xl font-bold text-terracotta">Rp 8.000</span>
-                        </div>
-                        <a href="https://wa.me/6281234567890?text=Hai%20Pak/Bu%2C%20saya%20ingin%20pesan%20Donat%20Co%20Coklat%20sebanyak%201%20porsi.%20Minimal%20PO%20hati:%20Rp%208.000" 
-                           target="_blank" 
-                           class="w-full bg-terracotta hover:bg-[#A8523D] text-white text-center py-2 rounded-full font-medium text-sm transition-all duration-300">
-                            Pesan via WhatsApp
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Menu Item 4 -->
-                <div class="bg-white rounded-xl card-shadow border border-terracotta overflow-hidden">
-                    <img src="https://via.placeholder.com/300x200/D4B38C/FF8A65?text=Klepon" alt="Klepon" class="w-full h-48 object-cover">
-                    <div class="p-6">
-                        <h3 class="text-xl font-semibold mb-2 text-terracotta">Klepon Kelapa</h3>
-                        <p class="text-gray-600 mb-4 text-sm">Klepon gula merah kemasan kemasan, hangatur beraroma.</p>
-                        <div class="flex justify-between items-center mb-4">
-                            <span class="text-2xl font-bold text-terracotta">Rp 10.000</span>
-                        </div>
-                        <a href="https://wa.me/6281234567890?text=Hai%20Pak/Bu%2C%20saya%20ingin%20pesan%20Klepon%20Kelapa%20sebanyak%201%20porsi.%20Minimal%20PO%20hati:%20Rp%2010.000" 
+                        <a href="https://wa.me/6281234567890?text=Hai%20Pak%2C%20saya%20ingin%20pre-order%20Es%20Daun%20Jeruk%20Kunci%20di%20Depot%20Bu%20Rudy.%20Berapa%20banyak%20porsi%20yang%20ingin%20anda%20pesan%3F" 
                            target="_blank" 
                            class="w-full bg-terracotta hover:bg-[#A8523D] text-white text-center py-2 rounded-full font-medium text-sm transition-all duration-300">
                             Pesan via WhatsApp
@@ -170,22 +193,39 @@
                     <div class="text-center">
                         <div class="w-16 h-16 bg-terracotta text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">1</div>
                         <h3 class="text-xl font-semibold mb-3">Pilih Menu</h3>
-                        <p class="text-gray-600">Pilih camilan atau dessert yang ingin Anda pesan dari menu kami.</p>
+                        <p class="text-gray-600">Pilih sambal ijo atau masakan rumahan yang ingin Anda pesan.</p>
                     </div>
                     
                     <!-- Step 2 -->
                     <div class="text-center">
                         <div class="w-16 h-16 bg-terracotta text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">2</div>
-                        <h3 class="text-xl font-semibold mb-3">Konfirmasi Slot PO</h3>
-                        <p class="text-gray-600">Klik tombol WhatsApp untuk memasyarakakan pesanan dengan kuota terbatas hari ini.</p>
+                        <h3 class="text-xl font-semibold mb-3">Pesan via WhatsApp</h3>
+                        <p class="text-gray-600">Klik tombol WhatsApp untuk memeasyen dengan kuota terbatas hari ini (maks 20 porsi).</p>
                     </div>
                     
                     <!-- Step 3 -->
                     <div class="text-center">
                         <div class="w-16 h-16 bg-terracotta text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">3</div>
-                        <h3 class="text-xl font-semibold mb-3">Kirim/Ambil di Surabaya</h3>
-                        <p class="text-gray-600">Konfirmasi pembayaran dan pilih lokasi pengambilan di area Surabaya & sekitarnya.</p>
+                        <h3 class="text-xl font-semibold mb-3">Kirim / Ambil di Tempat</h3>
+                        <p class="text-gray-600">Konfirmasi pembayaran & pilih lokasi: Wonokromo, Surabaya Selatan, atau ambil di tempat.</p>
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery Area -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-12 text-terracotta">Zona Pengiriman</h2>
+            <div class="max-w-2xl mx-auto">
+                <p class="text-lg text-gray-600 mb-6">
+                    Kami layani pengiriman ke area <strong>Wonokromo</strong> dan <strong>Surabaya Selatan</strong> dengan kurir instan. 
+                    Anda juga dapat mengambil pesanan langsung di lokasi kami.
+                </p>
+                <div class="bg-cream p-6 rounded-xl inline-block">
+                    <p class="text-terracotta font-semibold">Penutupan PO: 19.00 WIB setiap hari</p>
+                    <p class="text-gray-500 mt-2">Kuota terbatas: Maksimal 20 porsi per hari</p>
                 </div>
             </div>
         </div>
@@ -195,17 +235,19 @@
     <footer class="bg-terracotta text-white py-12">
         <div class="container mx-auto px-4">
             <div class="text-center">
-                <h3 class="text-2xl font-bold mb-4">Nama Brand</h3>
-                <p class="mb-6">Camilan & Dessert Rumahan Kami<br>
-                   Meluluui Kualitas Terjamin di Surabaya & Sekitarnya</p>
+                <h3 class="text-2xl font-bold mb-4">Depot Bu Rudy Surabaya</h3>
+                <p class="mb-6">
+                    Sambal Ijo Spesial & Masakan Rumahan Autentik<br>
+                    Dibuat dengan Kualitas Terjamin di Surabaya & Sekitarnya
+                </p>
                 
                 <div class="bg-white bg-opacity-10 rounded-full px-6 py-3 inline-block mb-6">
-                    <p class="font-semibold">Hubungi Kami: <a href="https://wa.me/6281234567890" target="_blank" class="underline hover:text-terracotta-light">6281234567890</a></p>
+                    <p class="font-semibold">Hubungi Kami: <a href="https://wa.me/6281234567890" target="_blank" class="underline hover:text-white">62 812-3456-7890</a></p>
                 </div>
                 
-                <div class="border-t border-terracotta/DARK pt-6 text-sm">
-                    <p>&amp;copy; 2024 Nama Brand. Semua hak dilindungi.</p>
-                    <p class="mt-2">Lokasi: Surabaya, Indonesia | Pengiriman: Gratis untuk area Surabaya Utara, Selatan, Timur, Barat Daya</p>
+                <div class="border-t border-white/30 pt-6 text-sm">
+                    <p>&copy; 2024 Depot Bu Rudy Surabaya. Semua hak dilindungi.</p>
+                    <p class="mt-2">Lokasi: Surabaya, Indonesia | Pengiriman: Wonokromo, Surabaya Selatan | Kurir Instan / Ambil di Tempat</p>
                 </div>
             </div>
         </div>
